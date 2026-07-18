@@ -1,0 +1,22 @@
+{
+    "workbench.list.openMode": "singleClick",
+    "workbench.editor.enablePreview": true,
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "workbench.editor.enablePreviewFromCodeNavigation": true,
+    "search.defaultViewMode": "tree",
+    "search.collapseResults": "alwaysCollapse",
+    "lldb.cargo": "/Users/adu/.cargo/bin/cargo",
+    "rust-analyzer.runnables.extraEnv":
+    {
+        "PATH": "/Users/adu/.cargo/bin:${env:PATH}"
+    },
+    "rust-analyzer.cargo.extraEnv":
+    {
+        "PATH": "/Users/adu/.cargo/bin:${env:PATH}"
+    },
+    "rust-analyzer.check.extraEnv":
+    {
+        "PATH": "/Users/adu/.cargo/bin:${env:PATH}"
+    },
+    "editor.accessibilitySupport": "on"
+}

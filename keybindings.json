@@ -1,0 +1,57 @@
+// User key bindings. These sit on top of the IntelliJ IDEA Keybindings extension.
+[
+  // IntelliJ IDEA Classic Mac OS X: select successively larger syntax blocks.
+  { "key": "cmd+w", "command": "-workbench.action.closeActiveEditor" },
+  { "key": "cmd+w", "command": "editor.action.smartSelect.grow", "when": "editorTextFocus" },
+  { "key": "cmd+shift+w", "command": "editor.action.smartSelect.shrink", "when": "editorTextFocus" },
+
+  // IntelliJ IDEA Classic Mac OS X navigation/search.
+  { "key": "cmd+shift+n", "command": "-workbench.action.newWindow" },
+  { "key": "cmd+shift+n", "command": "workbench.action.quickOpen" },
+  { "key": "cmd+shift+a", "command": "workbench.action.showCommands" },
+  { "key": "ctrl+shift+f", "command": "workbench.action.findInFiles" },
+  { "key": "cmd+o", "command": "workbench.action.showAllSymbols" },
+  { "key": "cmd+shift+o", "command": "workbench.action.quickOpen" },
+  { "key": "cmd+alt+o", "command": "workbench.action.gotoSymbol" },
+  { "key": "cmd+b", "command": "editor.action.revealDefinition", "when": "editorHasDefinitionProvider && editorTextFocus" },
+  { "key": "cmd+alt+b", "command": "editor.action.goToImplementation", "when": "editorHasImplementationProvider && editorTextFocus" },
+  { "key": "cmd+u", "command": "editor.action.goToImplementation", "when": "editorTextFocus" },
+  { "key": "cmd+l", "command": "workbench.action.gotoLine" },
+  { "key": "cmd+e", "command": "workbench.action.showAllEditors" },
+  { "key": "cmd+f12", "command": "workbench.action.gotoSymbol" },
+  { "key": "cmd+7", "command": "workbench.view.explorer" },
+  { "key": "cmd+3", "command": "references-view.showCallHierarchy", "when": "editorTextFocus" },
+  { "key": "ctrl+alt+h", "command": "references-view.showCallHierarchy", "when": "editorTextFocus" },
+  { "key": "alt+f7", "command": "references-view.findReferences", "when": "editorHasReferenceProvider && editorTextFocus" },
+  { "key": "cmd+7", "command": "references-view.findReferences", "when": "editorHasReferenceProvider && editorTextFocus" },
+
+  // Editing/refactoring.
+  { "key": "cmd+alt+l", "command": "editor.action.formatDocument", "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly" },
+  { "key": "cmd+y", "command": "editor.action.deleteLines", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "cmd+d", "command": "editor.action.copyLinesDownAction", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "ctrl+shift+j", "command": "editor.action.joinLines", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "cmd+r", "command": "editor.action.startFindReplaceAction", "when": "editorTextFocus" },
+  { "key": "cmd+alt+t", "command": "editor.action.surroundWithSnippet", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "cmd+.", "command": "editor.action.quickFix", "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly" },
+  { "key": "alt+enter", "command": "editor.action.quickFix", "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly" },
+  { "key": "shift+f6", "command": "editor.action.rename", "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly" },
+  { "key": "shift+^", "command": "editor.action.rename", "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly" },
+
+  // Tool windows and editor layout from your IntelliJIdea2025.3 custom keymap.
+  { "key": "cmd+0", "command": "workbench.action.terminal.toggleTerminal" },
+  { "key": "alt+f12", "command": "workbench.action.terminal.toggleTerminal" },
+  { "key": "cmd+alt+2", "command": "workbench.action.splitEditorRight" },
+  { "key": "cmd+alt+1", "command": "workbench.action.joinAllGroups" },
+  { "key": "cmd+alt+w", "command": "workbench.action.closeOtherEditors" },
+  { "key": "ctrl+shift+f10", "command": "workbench.action.debug.run" },
+  { "key": "ctrl+shift+f9", "command": "workbench.action.debug.start" },
+
+  { "key": "f4", "command": "editor.action.goToDeclaration", "when": "editorTextFocus" },
+  { "key": "cmd+2", "command": "editor.action.goToDeclaration", "when": "editorTextFocus" },
+
+  // Folding/expansion, matching IntelliJ-style plus/minus bindings where VS Code has equivalents.
+  { "key": "cmd+=", "command": "editor.unfold", "when": "editorFocus && foldingEnabled" },
+  { "key": "cmd+-", "command": "editor.fold", "when": "editorFocus && foldingEnabled" },
+  { "key": "cmd+shift+=", "command": "editor.unfoldAll", "when": "editorFocus && foldingEnabled" },
+  { "key": "cmd+shift+-", "command": "editor.foldAll", "when": "editorFocus && foldingEnabled" }
+]
